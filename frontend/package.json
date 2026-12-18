@@ -175,7 +175,7 @@
         "lodash.merge": "^4.6.2",
         "lodash.sortby": "^4.7.0",
         "lodash.uniqby": "^4.7.0",
-        "maplibre-gl": "^3.5.1",
+        "maplibre-gl": "^5.24.1",
         "marked": "^15.0.11",
         "mathjax-full": "3.2.2",
         "md5": "^2.3.0",
